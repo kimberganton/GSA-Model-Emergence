@@ -66,3 +66,27 @@ None of the macroscopic laws listed below are hardcoded into the network—each 
 
 #### 3.6. Universality of Gravity and the Equivalence Principle (from Principle IV)
 * **Mechanism:** If cluster mass $m$ directly slowed down internal $\sigma$-oscillation frequencies, different atomic species (such as $^{133}\text{Cs}$ and $^{87}\text{Sr}$) would age at different rates. **Principle IV** strictly forbids direct leakage of the transport scale into the $\sigma$-sector.
+  • Physical Meaning: All quantum clocks tick to the universal rhythm of the substrate, responding solely to the shared geometric compression of the baseline $\Phi(\mathbf{x})$. This explains the extraordinary empirical precision of the Einstein Equivalence Principle (verified to $< 2.4 \times 10^{-18}$).
+
+4. Summary Map of Emergence
+
+
+Foundational GSA Principle	Microscopic Graph Mechanism	Emergent Macroscopic Law
+I. Causality & Antisymmetry	Bounded neighborhood + $\mathcal{F}{\mathbf{x}\to\mathbf{y}} = -\mathcal{F}{\mathbf{y}\to\mathbf{x}}$	Spacetime $\mathbb{M}^{1,3}$, speed of light $c$, conservation laws (Noether), gravitomagnetism, Bianchi identities
+II. Scale Asymmetry $(s^+, s^-)$	Conjugate channels $(\sigma^+, \sigma^-)$ + quarter-turn $\mathbf{J}$ + $\mathbb{C}^3 \to \mathbb{R}^4$ reduction	Complex wavefunction $\Psi$, spin-1/2, Clifford algebra $\text{Cl}(3,1)$, Dirac & Schrödinger equations, gauge fields
+III. Hysteresis & Yield $\sigma_{\text{yield}}$	Elastoplastic transition + registry recording $\mathcal{M}_t$ + level cascade	Gravity (Poisson, MOND, Einstein), rest mass $m_{\text{eff}}$, wavefunction collapse, arrow of time, inflation
+IV. Sector Isolation	Zero projection of mass transport $m$ onto $\sigma$-sector frequencies	Einstein Equivalence Principle (universality of free fall & optical atomic clocks)
+
+
+5. Conclusion
+
+The central insight of GSA-Model is that fundamental laws of physics are not external rules imposed upon matter. Spacetime, gravity, quantum spinor structure, and temporal irreversibility are emergent phases of a single discrete causal network governed by asymmetric hysteretic response and strict isolation between phase and transport sectors. Replacing continuum infinities with local finite rules resolves the tension between General Relativity and Quantum Mechanics while rendering fundamental physics constructively computable.
+
+References
+
+1. Kimberg A. V. GSA-Model v7.5: Gravity, Cosmology, Quantum Mechanics, and Gauge Structure as Asymptotic Limits of a Causal Hysteresis Network // Zenodo (2026); DOI: 10.5281/zenodo.24888008.
+2. Bombelli L., Henson J., Sorkin R. Disjunctive events in causal sets // Class. Quantum Grav. 26, 145009 (2009).
+3. Jacobson T. Thermodynamics of Spacetime: The Einstein Equation of State // Phys. Rev. Lett. 75, 1260 (1995).
+4. Verlinde E. Emergent Gravity and the Dark Universe // SciPost Phys. 2, 016 (2017).
+5. 't Hooft G. The Cellular Automaton Interpretation of Quantum Mechanics // Springer (2016).
+6. Landauer R. Information is physical // Phys. Today 44(5), 23 (1991).
